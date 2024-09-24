@@ -20,15 +20,15 @@ Also existing expression evaluation libraries often face limitations in handling
 ## **Key Use Cases for NeonBlue.Expressions**  
 NeonBlue.Expressions is a versatile library that can be applied in many different scenarios, including:
 
-- Business Rules: Implement dynamic decision-making logic based on custom conditions.
-- Formulas and Calculations: Evaluate complex formulas within applications, much like a spreadsheet.
-- Data Manipulation: Transform and calculate data using user-defined rules.
-- Pivot Tables: Create dynamic summaries and reports from large datasets, ideal for business intelligence.
-- Scripting Languages: Add customizable expression evaluation to your automation scripts or applications.
-- Domain-Specific Languages (DSLs): Define specialized languages for specific fields like finance or scientific modeling.
-- Mathematical Equations: Evaluate advanced mathematical expressions, including statistical and trigonometric functions.
-- Scientific Simulations: Handle physics formulas, engineering calculations, and data analysis efficiently.
-- Data Visualization: Generate dynamic charts and graphs with values calculated from user-defined expressions.
+- **Business Rules**: Implement dynamic decision-making logic based on custom conditions.
+- **Formulas and Calculations**: Evaluate complex formulas within applications, much like a spreadsheet.
+- **Data Manipulation**: Transform and calculate data using user-defined rules.
+- **Pivot Tables**: Create dynamic summaries and reports from large datasets, ideal for business intelligence.
+- **Scripting Languages**: Add customizable expression evaluation to your automation scripts or applications.
+- **Domain-Specific Languages (DSLs)**: Define specialized languages for specific fields like finance or scientific modeling.
+- **Mathematical Equations**: Evaluate advanced mathematical expressions, including statistical and trigonometric functions.
+- **Scientific Simulations**: Handle physics formulas, engineering calculations, and data analysis efficiently.
+- **Data Visualization**: Generate dynamic charts and graphs with values calculated from user-defined expressions.
 
 ## **Installation**
 
@@ -46,3 +46,13 @@ NeonBlue.Expressions is a versatile library that can be applied in many differen
 ```bash
    dotnet add package NeonBlue.Expressions
 ```
+
+
+## **Expression Syntax in NeonBlue.Expressions**
+NeonBlue.Expressions is designed with flexibility and ease of use in mind, offering a rich syntax that closely resembles Excel expressions. This makes it intuitive for users who are familiar with spreadsheet tools while providing the performance and versatility developers need in business applications. 
+* **Operators:** The library provides support for a wide range of operators, making it suitable for complex evaluations.
+* **Built-in Functions:** NeonBlue.Expressions comes packed with numerous built-in functions that cover a broad spectrum of use cases. These functions allow users to craft expressions for a variety of business and scientific needs.
+* **String Literals:** Strings can be enclosed in single quotes (') directly within the expression, e.g., 'Hello World'.
+* **Date Literals:** Dates can be input by wrapping them in # symbols, e.g., #2023-09-24#, making it easy to integrate date operations within expressions.
+* **Custom Functions:** In addition to built-in functions, users can define their own custom functions and extend the library’s capabilities, making it an excellent choice for applications requiring a high degree of customization.
+
